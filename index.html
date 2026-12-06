@@ -1,26 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pale — Overview</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#242528">
+  <meta name="description" content="Ivan Tsang — personal portfolio, projects, and contact links.">
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <header class="site-header">
-        <div class="site-logo">Pale</div>
-        <nav class="nav-links">
-    <a href="index.html" class="active">Overview</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-</nav>
+  <main class="page-shell">
+    <header class="intro" aria-label="Introduction">
+      <h1 class="name" aria-label="Ivan Tsang."><span class="name-draw-text" id="nameDrawText">Ivan Tsang</span></h1>
+      <nav class="contacts" aria-label="Contact links">
+        <a class="contact-link" href="mailto:ivankingtsang@gmail.com">Email</a>
+        <button class="contact-link copy-link" type="button" data-copy="s3awhale" aria-label="Copy Discord username">Discord</button>
+        <a class="contact-link" href="https://github.com/fxmboi" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="contact-link" href="https://twitch.tv/cutefemboycat" target="_blank" rel="noreferrer">Twitch</a>
+      </nav>
+      <span class="copy-status" role="status" aria-live="polite"></span>
     </header>
 
-    <main class="gallery-grid" id="galleryContainer">
-    </main>
+    <section class="content-grid" aria-label="Portfolio and about me">
+      <section class="projects panel" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">creations</h2>
+        </div>
+        <div class="work-columns">
+          <section class="work-column" aria-labelledby="links-title">
+            <div class="column-heading"><h3 id="links-title">Links</h3></div>
+            <div class="link-list scroll-area" id="linkList"></div>
+          </section>
+          <section class="work-column" aria-labelledby="images-title">
+            <div class="column-heading"><h3 id="images-title">Images</h3></div>
+            <div class="image-list scroll-area" id="imageList"></div>
+          </section>
+        </div>
+      </section>
 
-    <script src="script.js"></script>
+      <aside class="about panel" aria-labelledby="about-title">
+        <div class="section-heading">
+          <h2 id="about-title">introduction<span class="heading-period">.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>Hey, I'm Ivan. I'm a creative person who enjoys bringing ideas to life through the internet and tools around me!</p>
+          <p>I like experimenting with new things, building projects from scratch, and finding the little details that make something feel polished. When I'm not working on a project, you'll probably find me drawing, playing guitar, gaming, or discovering something new to learn.</p>
+          <p>This is a small collection of things I've made, if you want more information about my work, feel free to reach out!</p>
+        </div>
+      </aside>
+    </section>
+    <footer class="page-footer"><span>© <span id="year"></span> IVAN TSANG</span></footer>
+  </main>
+  <script src="script.js"></script>
 </body>
 </html>
